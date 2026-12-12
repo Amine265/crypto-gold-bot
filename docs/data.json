@@ -2,10 +2,9 @@
  "market": {
   "bitcoin": {
    "label": "BTC",
-   "price": 47406.91,
-   "rsi": 57.0,
+   "price": 47837.58,
+   "rsi": 59.4,
    "sparkline": [
-    59916.93,
     59539.97,
     59428.09,
     60204.11,
@@ -29,15 +28,15 @@
     47605.06,
     46950.77,
     46721.39,
-    47406.91
+    47393.73,
+    47837.58
    ]
   },
   "ethereum": {
    "label": "ETH",
-   "price": 1455.97,
-   "rsi": 54.0,
+   "price": 1462.64,
+   "rsi": 53.5,
    "sparkline": [
-    1663.11,
     1652.39,
     1648.82,
     1664.38,
@@ -61,7 +60,8 @@
     1453.29,
     1449.32,
     1451.89,
-    1455.97
+    1454.55,
+    1462.64
    ]
   },
   "pax-gold": {
@@ -97,102 +97,118 @@
   },
   "solana": {
    "label": "SOL",
-   "price": 57.5,
-   "rsi": 50.6,
+   "price": 57.77,
+   "rsi": 50.7,
    "sparkline": [
-    71.67,
+    70.25,
     70.68,
-    70.71,
-    71.91,
-    71.68,
-    72.16,
-    73.53,
-    72.71,
-    71.95,
-    66.88,
-    69.76,
-    65.97,
-    56.13,
-    55.67,
-    58.49,
-    62.19,
-    62.14,
-    58.98,
-    58.96,
-    59.56,
-    62.43,
-    59.61,
-    58.17,
-    57.32,
-    57.5
+    70.7,
+    70.98,
+    72.08,
+    73.39,
+    72.36,
+    72.66,
+    65.08,
+    68.79,
+    65.99,
+    56.22,
+    56.9,
+    59.23,
+    61.53,
+    62.2,
+    59.09,
+    58.76,
+    59.55,
+    61.6,
+    59.64,
+    57.95,
+    57.05,
+    57.69,
+    57.77
    ]
   },
   "ripple": {
    "label": "XRP",
    "price": 0.78,
-   "rsi": 50.2,
+   "rsi": 55.1,
    "sparkline": [
-    0.95,
     0.94,
     0.93,
-    0.94,
+    0.93,
     0.94,
     0.94,
     0.96,
     0.95,
-    0.93,
-    0.9,
-    0.86,
+    0.94,
+    0.88,
+    0.85,
     0.82,
     0.72,
-    0.73,
     0.74,
-    0.78,
+    0.75,
+    0.77,
     0.8,
     0.78,
+    0.78,
     0.79,
-    0.79,
-    0.82,
+    0.8,
     0.8,
     0.78,
+    0.77,
     0.78,
     0.78
    ]
   },
   "chainlink": {
    "label": "LINK",
-   "price": 7.23,
-   "rsi": 55.7,
+   "price": 7.19,
+   "rsi": 47.0,
    "sparkline": [
-    9.32,
     9.12,
-    9.24,
-    9.25,
-    9.09,
+    9.26,
+    9.11,
+    9.06,
     9.16,
-    9.21,
-    8.97,
-    8.93,
-    8.56,
-    8.71,
+    9.18,
+    8.92,
+    9.0,
+    8.3,
+    8.6,
     8.52,
+    7.39,
+    7.37,
+    7.36,
+    7.55,
+    7.61,
+    7.34,
+    7.31,
+    7.18,
+    7.38,
     7.33,
     7.17,
-    7.35,
-    7.59,
-    7.64,
-    7.38,
-    7.34,
-    7.18,
-    7.48,
-    7.36,
-    7.21,
-    7.08,
-    7.23
+    7.05,
+    7.24,
+    7.19
    ]
   }
  },
  "signals": [
+  {
+   "time": "2026-12-12T17:19:00+00:00",
+   "asset": "XRP",
+   "type": "achat",
+   "reason": "Croisement haussier SMA20/SMA50 (golden cross)",
+   "plan": {
+    "entry": 0.78,
+    "sl": 0.78,
+    "tp1": 0.79,
+    "tp2": 0.79,
+    "risk_pct": 0.25,
+    "net_tp1": 0.78,
+    "net_tp2": 0.78,
+    "verdict": "\u2705"
+   }
+  },
   {
    "time": "2026-12-09T11:55:26+00:00",
    "asset": "XRP",
@@ -922,25 +938,9 @@
     "risk_pct": 0.71,
     "verdict": "\u2139\ufe0f"
    }
-  },
-  {
-   "time": "2026-11-16T16:56:28+00:00",
-   "asset": "XRP",
-   "type": "achat",
-   "reason": "Croisement haussier du MACD",
-   "plan": {
-    "entry": 0.96,
-    "sl": 0.95,
-    "tp1": 0.97,
-    "tp2": 0.97,
-    "risk_pct": 0.97,
-    "net_tp1": 0.54,
-    "net_tp2": 0.54,
-    "verdict": "\u2705"
-   }
   }
  ],
- "market_updated": "2026-12-12T02:36:09+00:00",
+ "market_updated": "2026-12-12T17:19:00+00:00",
  "updated": "2026-07-26T12:11:52+00:00",
  "traders": [
   {
@@ -4211,6 +4211,17 @@
  "plans_actifs": [],
  "signaux_resultats": [
   {
+   "time": "2026-12-12T17:19:00+00:00",
+   "signal_time": "2026-12-12T17:19:00+00:00",
+   "asset": "XRP",
+   "type": "achat",
+   "resultat": "SL",
+   "reason": "Croisement haussier SMA20/SMA50 (golden cross)",
+   "tp1_franchi": false,
+   "entry": 0.78,
+   "sortie": 0.78
+  },
+  {
    "time": "2026-12-10T02:52:34+00:00",
    "signal_time": "2026-12-09T11:55:26+00:00",
    "asset": "XRP",
@@ -4748,17 +4759,6 @@
    "tp1_franchi": false,
    "entry": 0.96,
    "sortie": 0.95
-  },
-  {
-   "time": "2026-11-16T06:52:33+00:00",
-   "signal_time": "2026-11-16T06:52:33+00:00",
-   "asset": "XRP",
-   "type": "achat",
-   "resultat": "SL",
-   "reason": "Croisement haussier SMA20/SMA50 (golden cross)",
-   "tp1_franchi": false,
-   "entry": 0.95,
-   "sortie": 0.95
   }
  ],
  "agent": {
@@ -4833,9 +4833,52 @@
   ],
   "positions": []
  },
- "calibrages_actifs": [
+ "calibrages_actifs": [],
+ "calibrages_resultats": [
   {
-   "time": "2026-12-05T08:02:53+00:00",
+   "time": "2026-12-12T17:19:00+00:00",
+   "asset": "XRP",
+   "coin": "ripple",
+   "variante": "C",
+   "entry": 0.78,
+   "sl": 0.78,
+   "tp1": 0.79,
+   "tp2": 0.79,
+   "tp1_franchi": false,
+   "signal_time": "2026-12-12T17:19:00+00:00",
+   "resultat": "SL",
+   "sortie": 0.78
+  },
+  {
+   "time": "2026-12-12T17:19:00+00:00",
+   "asset": "XRP",
+   "coin": "ripple",
+   "variante": "B",
+   "entry": 0.78,
+   "sl": 0.78,
+   "tp1": 0.79,
+   "tp2": 0.79,
+   "tp1_franchi": false,
+   "signal_time": "2026-12-12T17:19:00+00:00",
+   "resultat": "SL",
+   "sortie": 0.78
+  },
+  {
+   "time": "2026-12-12T17:19:00+00:00",
+   "asset": "XRP",
+   "coin": "ripple",
+   "variante": "A",
+   "entry": 0.78,
+   "sl": 0.78,
+   "tp1": 0.79,
+   "tp2": 0.79,
+   "tp1_franchi": false,
+   "signal_time": "2026-12-12T17:19:00+00:00",
+   "resultat": "SL",
+   "sortie": 0.78
+  },
+  {
+   "time": "2026-12-12T17:19:00+00:00",
    "asset": "SOL",
    "coin": "solana",
    "variante": "C",
@@ -4843,10 +4886,11 @@
    "sl": 55.12,
    "tp1": 60.1,
    "tp2": 62.59,
-   "tp1_franchi": true
-  }
- ],
- "calibrages_resultats": [
+   "tp1_franchi": true,
+   "signal_time": "2026-12-05T08:02:53+00:00",
+   "resultat": "expir\u00e9",
+   "sortie": 57.77
+  },
   {
    "time": "2026-12-10T02:52:34+00:00",
    "asset": "XRP",
@@ -7590,62 +7634,6 @@
    "signal_time": "2026-10-24T14:51:11+00:00",
    "resultat": "TP2",
    "sortie": 102.35
-  },
-  {
-   "time": "2026-10-24T22:24:48+00:00",
-   "asset": "SOL",
-   "coin": "solana",
-   "variante": "A",
-   "entry": 100.39,
-   "sl": 100.0,
-   "tp1": 100.79,
-   "tp2": 101.19,
-   "tp1_franchi": true,
-   "signal_time": "2026-10-24T14:51:11+00:00",
-   "resultat": "TP2",
-   "sortie": 101.36
-  },
-  {
-   "time": "2026-10-24T17:43:27+00:00",
-   "asset": "ETH",
-   "coin": "ethereum",
-   "variante": "C",
-   "entry": 2342.6,
-   "sl": 2330.96,
-   "tp1": 2354.23,
-   "tp2": 2365.86,
-   "tp1_franchi": false,
-   "signal_time": "2026-10-24T14:51:11+00:00",
-   "resultat": "SL",
-   "sortie": 2316.12
-  },
-  {
-   "time": "2026-10-24T17:43:27+00:00",
-   "asset": "ETH",
-   "coin": "ethereum",
-   "variante": "B",
-   "entry": 2342.6,
-   "sl": 2335.62,
-   "tp1": 2354.23,
-   "tp2": 2365.86,
-   "tp1_franchi": false,
-   "signal_time": "2026-10-24T14:51:11+00:00",
-   "resultat": "SL",
-   "sortie": 2316.12
-  },
-  {
-   "time": "2026-10-24T17:43:27+00:00",
-   "asset": "ETH",
-   "coin": "ethereum",
-   "variante": "A",
-   "entry": 2342.6,
-   "sl": 2335.62,
-   "tp1": 2349.57,
-   "tp2": 2356.55,
-   "tp1_franchi": false,
-   "signal_time": "2026-10-24T14:51:11+00:00",
-   "resultat": "SL",
-   "sortie": 2316.12
   }
  ],
  "b0": {
