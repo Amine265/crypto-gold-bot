@@ -7628,17 +7628,17 @@
   }
  ],
  "b0": {
-  "maj": "2026-12-21T05:36:11+00:00",
+  "maj": "2026-12-22T06:41:30+00:00",
   "pause": true,
   "alloc": 45.0,
   "actifs": {
    "BTC": {
     "au_dessus": false,
     "depuis": "2026-11-12",
-    "cloture": 46418.9,
-    "sma200": 68823.14,
+    "cloture": 44992.75,
+    "sma200": 68728.91,
     "source": "Kraken XBTUSDC",
-    "date_cloture": "2026-12-20",
+    "date_cloture": "2026-12-21",
     "position": null,
     "dernier_evenement": {
      "time": "2026-11-13T06:42:12+00:00",
@@ -7648,10 +7648,10 @@
    "ETH": {
     "au_dessus": false,
     "depuis": "2026-11-08",
-    "cloture": 1541.47,
-    "sma200": 2038.64,
+    "cloture": 1485.48,
+    "sma200": 2037.22,
     "source": "Kraken ETHUSDC",
-    "date_cloture": "2026-12-20",
+    "date_cloture": "2026-12-21",
     "position": null,
     "dernier_evenement": {
      "time": "2026-11-09T06:23:03+00:00",
