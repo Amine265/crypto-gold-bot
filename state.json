@@ -2,7 +2,7 @@
   "bitcoin": "",
   "ethereum": "",
   "pax-gold": "Croisement haussier du MACD",
-  "solana": "",
+  "solana": "Croisement baissier du MACD",
   "ripple": "",
-  "chainlink": "Croisement haussier SMA20/SMA50 (golden cross)"
+  "chainlink": ""
 }
